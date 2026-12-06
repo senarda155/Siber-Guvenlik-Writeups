@@ -10,9 +10,10 @@ yaklaşım neden çalıştı.
 
 ## Index
 
-| Platform | Challenge | Level | Writeup |
-| --- | --- | --- | --- |
-| OverTheWire | Bandit | 0–10 | [Bandit 0–10](Bandit-0-10-Writeup.md) |
+| Platform | Challenge | Level | Key techniques | Writeup |
+| --- | --- | --- | --- | --- |
+| OverTheWire | Bandit | 0–10 | SSH, file permissions, base64, find | [Bandit 0–10](Bandit-0-10-Writeup.md) |
+
 
 ## How each writeup is structured
 
